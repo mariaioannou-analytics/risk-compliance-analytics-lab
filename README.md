@@ -101,9 +101,6 @@ Alerts were segmented into:
 - Business interpretation of analytical results
 - Translating AML risk indicators into operational decision support
 
-[View Project 2](projects/02-aml-alert-triage-analysis/)
-
----
 
 ## Analytics Approach
 
@@ -147,11 +144,27 @@ This lab is being developed around analytics use cases relevant to:
 
 ---
 
-## Repository Status
 
-| Project | Status |
-|---|---|
-| KYC Workload & Risk Dashboard | ✅ Completed |
-| AML Alert Triage Analysis | ✅ Completed |
+## Project 03 — Financial Crime Case Investigation Analysis
 
-Further projects will build on the same principle: combining **risk and compliance domain knowledge with practical analytics skills**.
+An SQL-based financial crime investigation case study integrating customer profiles, transactions, alerts and investigation cases.
+
+**Tools:** SQL, DuckDB, Google Colab
+
+**Key Skills:**
+- Relational data analysis
+- Common Table Expressions (CTEs)
+- Conditional aggregation
+- Window functions
+- Multi-table joins
+- Data validation and reconciliation
+- Risk-based investigation prioritisation
+
+**Key Results:**
+- Integrated 4 relational datasets into 50 customer risk profiles.
+- Identified 47 active investigation cases, including 4 Critical and 11 High-priority cases.
+- Developed an illustrative investigation scoring and ranking framework.
+- Identified 6 Medium-risk customers among the 10 highest-ranked customers.
+- Successfully reconciled all five core data metrics.
+
+
