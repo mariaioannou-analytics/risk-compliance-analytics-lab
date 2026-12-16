@@ -1,0 +1,61 @@
+﻿case_id,customer_id,linked_alert_id,opened_date,case_type,case_status,case_reason,assigned_team
+K001,C030,A042,2026-09-16,PEP Review,Open,Transaction Pattern,Financial Crime Team B
+K002,C022,A003,2026-08-01,Adverse Media Review,Open,Alert Escalation,Financial Crime Team A
+K003,C032,A002,2026-04-01,AML Investigation,Closed,Alert Escalation,Financial Crime Team A
+K004,C011,A049,2026-02-21,Adverse Media Review,Open,Alert Escalation,EDD Team
+K005,C047,A082,2026-10-12,EDD Review,Open,Alert Escalation,EDD Team
+K006,C001,A009,2026-08-19,PEP Review,Open,Transaction Pattern,EDD Team
+K007,C009,A001,2026-07-27,EDD Review,Closed,Alert Escalation,Financial Crime Team B
+K008,C047,A059,2026-06-19,AML Investigation,Open,Transaction Pattern,EDD Team
+K009,C031,A010,2026-06-08,AML Investigation,In Progress,Transaction Pattern,Financial Crime Team A
+K010,C033,A011,2026-08-18,PEP Review,In Progress,Alert Escalation,EDD Team
+K011,C011,A022,2026-06-13,EDD Review,Open,Alert Escalation,Financial Crime Team B
+K012,C048,A088,2026-09-21,PEP Review,In Progress,Alert Escalation,Financial Crime Team A
+K013,C031,A102,2026-05-27,EDD Review,Open,Adverse Media,EDD Team
+K014,C009,A008,2026-06-18,AML Investigation,In Progress,Adverse Media,Financial Crime Team B
+K015,C040,A078,2026-10-01,PEP Review,Closed,PEP,EDD Team
+K016,C033,A081,2026-05-18,EDD Review,Open,Adverse Media,Financial Crime Team B
+K017,C022,A115,2026-08-01,Adverse Media Review,Open,Alert Escalation,EDD Team
+K018,C005,A111,2026-04-05,AML Investigation,In Progress,Transaction Pattern,Financial Crime Team B
+K019,C009,A043,2026-10-04,Adverse Media Review,Closed,Adverse Media,EDD Team
+K020,C034,A041,2026-08-30,Adverse Media Review,In Progress,Alert Escalation,Financial Crime Team A
+K021,C022,A013,2026-03-14,AML Investigation,In Progress,Transaction Pattern,EDD Team
+K022,C025,A064,2026-07-29,Adverse Media Review,In Progress,Adverse Media,Financial Crime Team B
+K023,C035,A095,2026-03-19,EDD Review,Open,Alert Escalation,Financial Crime Team B
+K024,C013,A070,2026-11-07,Adverse Media Review,In Progress,Alert Escalation,Financial Crime Team B
+K025,C046,A038,2026-09-18,Adverse Media Review,Open,Alert Escalation,Financial Crime Team A
+K026,C026,A061,2026-07-19,PEP Review,In Progress,Alert Escalation,Financial Crime Team B
+K027,C050,A107,2026-07-05,PEP Review,In Progress,Transaction Pattern,Financial Crime Team B
+K028,C027,A040,2026-11-22,AML Investigation,In Progress,Transaction Pattern,Financial Crime Team B
+K029,C011,A025,2026-07-29,Adverse Media Review,In Progress,Transaction Pattern,EDD Team
+K030,C023,A033,2026-08-15,EDD Review,Open,Alert Escalation,Financial Crime Team B
+K031,C011,A023,2026-09-06,AML Investigation,Open,Alert Escalation,Financial Crime Team B
+K032,C002,A004,2026-04-18,PEP Review,In Progress,Transaction Pattern,EDD Team
+K033,C025,A112,2026-05-28,AML Investigation,Closed,Transaction Pattern,EDD Team
+K034,C026,A103,2026-02-09,Adverse Media Review,In Progress,Adverse Media,Financial Crime Team A
+K035,C026,A005,2026-07-07,PEP Review,Open,Transaction Pattern,EDD Team
+K036,C037,A055,2026-11-12,Adverse Media Review,In Progress,Adverse Media,Financial Crime Team A
+K037,C045,A117,2026-07-02,AML Investigation,Closed,PEP,EDD Team
+K038,C003,A099,2026-09-19,AML Investigation,In Progress,Alert Escalation,EDD Team
+K039,C014,A077,2026-02-20,PEP Review,In Progress,High-Risk Country,Financial Crime Team A
+K040,C030,A024,2026-09-17,EDD Review,Closed,Alert Escalation,EDD Team
+K041,C037,A109,2026-02-25,PEP Review,Closed,Alert Escalation,Financial Crime Team A
+K042,C004,A105,2026-04-25,AML Investigation,Closed,Alert Escalation,Financial Crime Team A
+K043,C047,A092,2026-04-11,PEP Review,In Progress,PEP,Financial Crime Team A
+K044,C028,A044,2026-09-01,AML Investigation,Closed,Alert Escalation,Financial Crime Team A
+K045,C046,A090,2026-04-14,PEP Review,Open,Alert Escalation,EDD Team
+K046,C022,A094,2026-05-01,PEP Review,In Progress,Alert Escalation,EDD Team
+K047,C015,A034,2026-09-03,EDD Review,Open,Transaction Pattern,Financial Crime Team A
+K048,C017,A104,2026-05-23,Adverse Media Review,Closed,Transaction Pattern,Financial Crime Team B
+K049,C027,A047,2026-06-19,EDD Review,Open,Transaction Pattern,Financial Crime Team A
+K050,C034,A108,2026-11-25,Adverse Media Review,In Progress,Transaction Pattern,Financial Crime Team A
+K051,C047,A048,2026-09-10,EDD Review,Closed,Alert Escalation,EDD Team
+K052,C009,A014,2026-05-24,Adverse Media Review,Open,Adverse Media,Financial Crime Team B
+K053,C005,A017,2026-05-24,Adverse Media Review,In Progress,Transaction Pattern,Financial Crime Team B
+K054,C041,A018,2026-03-13,AML Investigation,In Progress,Transaction Pattern,EDD Team
+K055,C037,A052,2026-03-06,PEP Review,Closed,Adverse Media,Financial Crime Team B
+K056,C021,A071,2026-10-27,AML Investigation,In Progress,Alert Escalation,Financial Crime Team A
+K057,C028,A056,2026-04-15,Adverse Media Review,Open,PEP,EDD Team
+K058,C045,A083,2026-03-01,PEP Review,In Progress,PEP,EDD Team
+K059,C006,A076,2026-06-20,AML Investigation,In Progress,PEP,EDD Team
+K060,C011,A006,2026-08-08,AML Investigation,In Progress,Alert Escalation,EDD Team

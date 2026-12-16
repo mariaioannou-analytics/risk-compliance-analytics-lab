@@ -1,0 +1,121 @@
+﻿alert_id,customer_id,alert_date,alert_type,severity,alert_status
+A001,C009,2026-07-24,High Value Transaction,High,Open
+A002,C032,2026-03-27,Unusual Activity,Medium,Under Review
+A003,C022,2026-07-28,High-Risk Country,Medium,Closed
+A004,C002,2026-04-10,Rapid Movement of Funds,Medium,Closed
+A005,C026,2026-07-01,Structuring,High,Closed
+A006,C011,2026-07-29,Rapid Movement of Funds,High,Closed
+A007,C017,2026-11-11,Unusual Activity,Low,Open
+A008,C009,2026-06-15,Structuring,High,Under Review
+A009,C001,2026-08-14,Unusual Activity,Medium,Closed
+A010,C031,2026-06-03,Rapid Movement of Funds,Medium,Closed
+A011,C033,2026-08-18,Unusual Activity,Medium,Under Review
+A012,C026,2026-06-25,Rapid Movement of Funds,Medium,Under Review
+A013,C022,2026-03-07,High Value Transaction,High,Closed
+A014,C009,2026-05-15,High Value Transaction,Low,Under Review
+A015,C006,2026-08-18,High-Risk Country,Medium,Under Review
+A016,C035,2026-08-07,Unusual Activity,Medium,Closed
+A017,C005,2026-05-18,High-Risk Country,Low,Closed
+A018,C041,2026-03-04,Rapid Movement of Funds,Medium,Under Review
+A019,C047,2026-08-08,High Value Transaction,Medium,Closed
+A020,C016,2026-03-09,Rapid Movement of Funds,High,Open
+A021,C014,2026-03-24,Unusual Activity,Medium,Under Review
+A022,C011,2026-06-08,Structuring,Medium,Closed
+A023,C011,2026-09-01,High Value Transaction,Low,Closed
+A024,C030,2026-09-07,High Value Transaction,Medium,Open
+A025,C011,2026-07-23,Unusual Activity,Medium,Under Review
+A026,C031,2026-07-12,Structuring,Low,Closed
+A027,C022,2026-09-09,Rapid Movement of Funds,Medium,Closed
+A028,C028,2026-11-09,Rapid Movement of Funds,High,Under Review
+A029,C026,2026-02-01,High Value Transaction,Low,Closed
+A030,C031,2026-07-05,High Value Transaction,Medium,Under Review
+A031,C014,2026-02-12,Rapid Movement of Funds,Low,Closed
+A032,C026,2026-04-21,High Value Transaction,Medium,Open
+A033,C023,2026-08-07,Structuring,High,Open
+A034,C015,2026-08-24,Structuring,Medium,Closed
+A035,C037,2026-10-06,Unusual Activity,Low,Under Review
+A036,C045,2026-03-21,Structuring,Medium,Closed
+A037,C002,2026-08-15,High Value Transaction,Low,Closed
+A038,C046,2026-09-11,High-Risk Country,Medium,Closed
+A039,C008,2026-02-06,High-Risk Country,Low,Open
+A040,C027,2026-11-17,Unusual Activity,Medium,Under Review
+A041,C034,2026-08-21,High-Risk Country,Medium,Closed
+A042,C030,2026-09-10,Rapid Movement of Funds,High,Closed
+A043,C009,2026-10-02,Structuring,Medium,Closed
+A044,C028,2026-08-24,Structuring,High,Under Review
+A045,C034,2026-10-05,Structuring,Low,Open
+A046,C025,2026-11-15,Structuring,Medium,Closed
+A047,C027,2026-06-17,High-Risk Country,Medium,Under Review
+A048,C047,2026-08-31,High-Risk Country,High,Under Review
+A049,C011,2026-02-13,Rapid Movement of Funds,Medium,Open
+A050,C022,2026-09-15,Structuring,Low,Open
+A051,C002,2026-05-14,Rapid Movement of Funds,Low,Open
+A052,C037,2026-02-28,Unusual Activity,High,Closed
+A053,C047,2026-06-28,High Value Transaction,Low,Under Review
+A054,C040,2026-09-30,High Value Transaction,High,Under Review
+A055,C037,2026-11-07,Structuring,High,Closed
+A056,C028,2026-04-14,High Value Transaction,Medium,Under Review
+A057,C045,2026-06-11,Unusual Activity,Medium,Open
+A058,C012,2026-06-19,High Value Transaction,Medium,Under Review
+A059,C047,2026-06-19,Rapid Movement of Funds,High,Closed
+A060,C002,2026-08-17,Unusual Activity,Low,Closed
+A061,C026,2026-07-12,High-Risk Country,Medium,Closed
+A062,C028,2026-10-15,High-Risk Country,High,Under Review
+A063,C036,2026-10-30,Rapid Movement of Funds,High,Under Review
+A064,C025,2026-07-28,Rapid Movement of Funds,High,Under Review
+A065,C020,2026-10-15,Rapid Movement of Funds,Low,Closed
+A066,C031,2026-02-16,Structuring,Low,Closed
+A067,C014,2026-08-21,Unusual Activity,High,Open
+A068,C025,2026-05-28,High-Risk Country,Low,Open
+A069,C009,2026-07-19,High-Risk Country,Low,Under Review
+A070,C013,2026-11-05,Unusual Activity,High,Closed
+A071,C021,2026-10-27,Unusual Activity,Medium,Under Review
+A072,C045,2026-11-17,Unusual Activity,Low,Under Review
+A073,C028,2026-04-02,Unusual Activity,Low,Under Review
+A074,C045,2026-07-14,High-Risk Country,Low,Closed
+A075,C020,2026-06-21,Unusual Activity,Low,Closed
+A076,C006,2026-06-17,Structuring,High,Under Review
+A077,C014,2026-02-14,Rapid Movement of Funds,High,Open
+A078,C040,2026-09-29,Rapid Movement of Funds,High,Open
+A079,C025,2026-04-25,Unusual Activity,High,Open
+A080,C025,2026-06-19,High-Risk Country,Low,Open
+A081,C033,2026-05-16,High Value Transaction,High,Open
+A082,C047,2026-10-09,Rapid Movement of Funds,Medium,Closed
+A083,C045,2026-02-22,Structuring,Medium,Closed
+A084,C025,2026-11-02,Structuring,High,Closed
+A085,C035,2026-03-28,High-Risk Country,High,Under Review
+A086,C045,2026-06-06,Structuring,Low,Under Review
+A087,C049,2026-08-18,Structuring,High,Closed
+A088,C048,2026-09-14,High-Risk Country,Medium,Closed
+A089,C040,2026-04-27,High-Risk Country,High,Open
+A090,C046,2026-04-14,High-Risk Country,Medium,Closed
+A091,C026,2026-03-30,Unusual Activity,Low,Closed
+A092,C047,2026-04-11,High-Risk Country,Medium,Under Review
+A093,C026,2026-05-15,High-Risk Country,High,Open
+A094,C022,2026-04-25,High Value Transaction,Medium,Open
+A095,C035,2026-03-16,Structuring,Medium,Closed
+A096,C037,2026-04-23,High-Risk Country,Low,Under Review
+A097,C002,2026-07-22,Structuring,High,Closed
+A098,C043,2026-04-16,Unusual Activity,High,Closed
+A099,C003,2026-09-17,Rapid Movement of Funds,Medium,Closed
+A100,C007,2026-05-15,High Value Transaction,High,Closed
+A101,C014,2026-10-14,Structuring,High,Closed
+A102,C031,2026-05-23,Structuring,Medium,Closed
+A103,C026,2026-02-04,Unusual Activity,High,Closed
+A104,C017,2026-05-18,High Value Transaction,Medium,Open
+A105,C004,2026-04-16,High Value Transaction,Medium,Closed
+A106,C041,2026-03-17,High Value Transaction,Medium,Open
+A107,C050,2026-06-26,Structuring,Medium,Closed
+A108,C034,2026-11-15,Unusual Activity,Medium,Closed
+A109,C037,2026-02-19,High Value Transaction,Medium,Closed
+A110,C022,2026-03-07,High-Risk Country,Low,Closed
+A111,C005,2026-04-04,Rapid Movement of Funds,Medium,Under Review
+A112,C025,2026-05-19,Structuring,High,Open
+A113,C029,2026-10-29,High Value Transaction,Low,Under Review
+A114,C033,2026-06-28,High-Risk Country,Low,Closed
+A115,C022,2026-08-01,Unusual Activity,Medium,Closed
+A116,C026,2026-10-13,High-Risk Country,Low,Closed
+A117,C045,2026-06-29,Unusual Activity,High,Open
+A118,C002,2026-04-02,Unusual Activity,Medium,Closed
+A119,C050,2026-07-21,Rapid Movement of Funds,Medium,Under Review
+A120,C032,2026-05-15,Rapid Movement of Funds,High,Open

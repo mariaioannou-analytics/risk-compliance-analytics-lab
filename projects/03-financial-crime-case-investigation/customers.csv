@@ -1,0 +1,51 @@
+﻿customer_id,customer_type,country,country_risk,customer_risk_rating,pep_flag,adverse_media_flag,occupation_or_industry,onboarding_date
+C001,Individual,UAE,Medium,Low,No,No,Employee,2025-01-21
+C002,Individual,Cyprus,Medium,Medium,Yes,No,Self-employed,2025-02-23
+C003,Corporate,UAE,Medium,Low,No,No,Real Estate,2022-01-14
+C004,Corporate,Turkey,Medium,Low,No,No,Employee,2022-07-29
+C005,Individual,France,Low,Low,No,No,Business Owner,2024-07-29
+C006,Corporate,Greece,Low,Medium,Yes,No,Self-employed,2025-03-28
+C007,Individual,UAE,Medium,Low,No,No,Real Estate,2023-04-22
+C008,Individual,Greece,Low,Low,No,No,Self-employed,2023-12-29
+C009,Corporate,UAE,Medium,Medium,No,Yes,Shipping,2024-12-29
+C010,Individual,Germany,Low,Low,No,Unknown,Real Estate,2023-10-27
+C011,Individual,Turkey,Medium,Medium,No,No,Employee,2023-07-03
+C012,Corporate,Germany,Low,Low,No,No,Shipping,2024-03-21
+C013,Individual,Netherlands,Low,Low,No,No,Investor,2025-04-12
+C014,Individual,Russia,High,High,No,Unknown,Real Estate,2022-07-06
+C015,Individual,Greece,Low,Low,No,No,Employee,2025-05-06
+C016,Individual,France,Low,Low,No,No,Shipping,2022-08-23
+C017,Corporate,Serbia,Medium,Low,No,No,Self-employed,2024-06-09
+C018,Corporate,Netherlands,Low,Low,No,No,Employee,2024-11-05
+C019,Individual,Serbia,Medium,Low,No,No,Real Estate,2024-02-05
+C020,Corporate,Greece,Low,Low,No,Unknown,Employee,2024-09-27
+C021,Individual,Greece,Low,Low,No,No,Self-employed,2022-04-29
+C022,Corporate,Serbia,Medium,Medium,Yes,No,Real Estate,2024-12-26
+C023,Corporate,Greece,Low,Low,No,No,Business Owner,2023-03-10
+C024,Corporate,Turkey,Medium,Low,No,No,Business Owner,2024-06-16
+C025,Individual,Netherlands,Low,High,Yes,Yes,Self-employed,2025-04-20
+C026,Corporate,Greece,Low,High,Yes,Yes,Employee,2023-11-08
+C027,Individual,Netherlands,Low,Low,No,No,Real Estate,2023-05-13
+C028,Individual,Netherlands,Low,Medium,Yes,No,Investor,2024-05-17
+C029,Corporate,Netherlands,Low,Low,No,Unknown,Investor,2022-05-05
+C030,Corporate,Turkey,Medium,Medium,No,No,Investor,2022-10-15
+C031,Individual,Greece,Low,Medium,No,Yes,Shipping,2022-04-14
+C032,Corporate,North Korea,High,Medium,No,Unknown,Investor,2022-12-07
+C033,Individual,Netherlands,Low,Medium,No,Yes,Investor,2022-01-05
+C034,Corporate,Germany,Low,Low,No,No,Self-employed,2022-11-14
+C035,Corporate,Germany,Low,Low,No,No,Employee,2022-04-28
+C036,Individual,Cyprus,Medium,Low,No,No,Employee,2023-01-16
+C037,Corporate,Cyprus,Medium,Medium,No,Yes,Business Owner,2025-03-31
+C038,Individual,Greece,Low,Low,No,No,Self-employed,2023-06-19
+C039,Individual,UAE,Medium,Low,No,No,Consultant,2024-07-25
+C040,Corporate,Russia,High,High,Yes,No,Business Owner,2022-05-31
+C041,Individual,Germany,Low,Low,No,No,Consultant,2024-01-27
+C042,Corporate,Greece,Low,Low,No,No,Consultant,2025-02-09
+C043,Individual,Russia,High,Medium,No,No,Self-employed,2025-02-07
+C044,Individual,Germany,Low,Low,No,No,Investor,2024-11-01
+C045,Corporate,Germany,Low,Medium,Yes,No,Employee,2022-04-01
+C046,Individual,Germany,Low,Low,No,No,Shipping,2025-02-03
+C047,Individual,France,Low,Medium,Yes,No,Employee,2025-01-22
+C048,Individual,Serbia,Medium,Low,No,No,Real Estate,2024-01-17
+C049,Individual,Belarus,High,Medium,No,No,Real Estate,2023-12-26
+C050,Corporate,Cyprus,Medium,Low,No,No,Real Estate,2022-11-29
