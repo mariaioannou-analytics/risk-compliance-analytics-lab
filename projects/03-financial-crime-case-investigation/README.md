@@ -1,22 +1,77 @@
+
 # Financial Crime Case Investigation Analysis
 
-SQL / DuckDB case study using four linked synthetic datasets to prioritise investigations and identify customers for further review.
+## Project Overview
 
-## Run the notebook
-Install Python and DuckDB (`pip install duckdb`), then open `Financial_Crime_Case_Investigation_cleaned.ipynb` in Jupyter or Colab. The notebook reads CSV files from `data/` or the current directory. Run all cells in order. Retained outputs show the original Colab run; the unified queue is an additional query derived from the original ranking.
+This project demonstrates how SQL can support financial crime investigations, customer risk analysis and risk-based case prioritisation using four interconnected synthetic datasets.
 
-## Data and methods
-- 50 customers, 500 transactions, 120 alerts, 60 cases.
-- SQL joins, GROUP BY, conditional aggregation, CTEs, COALESCE, reconciliation and ROW_NUMBER window functions.
-- Pre-aggregation avoids fan-out across customer-level joins; case-to-alert joins use linked alert IDs.
+## Business Objectives
 
-## Key findings
-- 47 active cases: 4 Critical, 11 High and 32 Standard.
-- C026 ranks first (21), C025 second (19), and Medium-risk C047 third (14).
-- Six of the top ten customers have a Medium existing risk rating.
-- Reconciliation matched all five baseline totals (50 / 500 / 120 / 60 / 47).
+- Identify customers requiring further investigation.
+- Analyse high-risk transactions and high-severity alerts.
+- Prioritise active investigation cases.
+- Compare existing customer risk ratings with an investigation score.
+- Validate data integrity across multiple relational tables.
+
+## Dataset
+
+| Dataset | Records |
+|---|---:|
+| Customers | 50 |
+| Transactions | 500 |
+| Alerts | 120 |
+| Cases | 60 |
+
+All datasets are synthetic and designed for analytical demonstration purposes.
+
+## Tools and SQL Skills
+
+- SQL / DuckDB
+- Google Colab
+- INNER JOIN and LEFT JOIN
+- GROUP BY and HAVING
+- Conditional aggregation
+- CASE WHEN
+- Common Table Expressions (CTEs)
+- COALESCE
+- Window functions (ROW_NUMBER)
+- Multi-table aggregation
+- Data reconciliation and validation
+
+## Analytical Workflow
+
+1. Customer Risk Profiling
+2. Alert Activity Analysis
+3. Transaction Risk Analysis
+4. Case Prioritisation
+5. Integrated Customer Risk Profile
+6. Data Validation
+7. Investigation Scoring and Ranking
+
+## Key Findings
+
+- 47 active investigation cases were identified.
+- 4 cases were classified as Critical, 11 as High and 32 as Standard.
+- Six of the ten highest-ranked customers had an existing Medium risk rating.
+- Customer C026 achieved the highest investigation score of 21.
+- Customer C047, classified as Medium risk, ranked third with a score of 14.
+
+These findings illustrate how transaction activity, alerts and investigation history can complement existing customer risk classifications.
+
+## Data Quality and Validation
+
+Customer-level pre-aggregation was applied to prevent row multiplication across one-to-many relationships.
+
+All five reconciliation checks matched the original dataset totals.
 
 ## Limitations
-All records and country risk classifications are synthetic. Scoring weights are illustrative, related alerts and cases may overlap, and there are no validated outcome labels. Scores prioritise review; they do not prove financial crime or replace formal AML risk assessment.
 
+The investigation score uses illustrative weights and is not a validated AML risk model.
 
+Alerts and investigation cases may contain overlapping risk indicators. The results support investigation prioritisation rather than establish evidence of financial crime.
+
+## How to Run
+
+Open the Jupyter notebook in Google Colab or Jupyter.
+
+Install DuckDB if required, make the four CSV datasets available in the working directory and execute the notebook cells sequentially.
